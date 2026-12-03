@@ -57,6 +57,7 @@
 | [0477-total-hamming-distance](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
+| [0665-non-decreasing-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0665-non-decreasing-array) |
 | [1207-unique-number-of-occurrences](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1352-product-of-the-last-k-numbers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
