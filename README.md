@@ -85,6 +85,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
+| [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0436-find-right-interval](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0436-find-right-interval) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -140,6 +141,7 @@
 | [0029-divide-two-integers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0231-power-of-two) |
+| [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
