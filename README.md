@@ -20,6 +20,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -81,6 +83,7 @@
 | [0412-fizz-buzz](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1929-concatenation-of-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
