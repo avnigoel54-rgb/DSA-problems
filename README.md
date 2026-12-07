@@ -9,6 +9,7 @@
 | [0032-longest-valid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0032-longest-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0301-remove-invalid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0504-base-7](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0504-base-7) |
@@ -128,6 +129,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0771-jewels-and-stones) |
@@ -313,4 +315,12 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
