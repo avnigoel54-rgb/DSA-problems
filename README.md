@@ -30,6 +30,7 @@
 | [0020-valid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0032-longest-valid-parentheses) |
 | [0143-reorder-list](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0143-reorder-list) |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -61,6 +62,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
 | [0665-non-decreasing-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0665-non-decreasing-array) |
 | [1207-unique-number-of-occurrences](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
@@ -247,12 +249,14 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
 |  |
@@ -277,6 +281,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -330,4 +335,12 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
