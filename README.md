@@ -62,6 +62,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0477-total-hamming-distance) |
+| [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
@@ -97,6 +98,7 @@
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0436-find-right-interval](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0436-find-right-interval) |
+| [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -111,6 +113,7 @@
 | [0436-find-right-interval](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -183,6 +186,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
 | [0678-valid-parenthesis-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -224,6 +228,7 @@
 | [0143-reorder-list](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0143-reorder-list) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
+| [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Recursion
