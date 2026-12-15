@@ -75,6 +75,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1732-find-the-highest-altitude](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -208,6 +209,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -325,6 +327,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Ordered Set
 |  |
 | ------- |
@@ -353,4 +356,8 @@
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
