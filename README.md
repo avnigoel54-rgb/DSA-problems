@@ -39,6 +39,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -80,6 +81,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -356,6 +358,7 @@
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
+| [2104-sum-of-subarray-ranges](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Cartesian Tree
 |  |
 | ------- |
