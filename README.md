@@ -101,6 +101,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0436-find-right-interval](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0436-find-right-interval) |
@@ -182,6 +183,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0029-divide-two-integers) |
+| [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0389-find-the-difference) |
@@ -274,6 +276,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
@@ -299,6 +302,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
