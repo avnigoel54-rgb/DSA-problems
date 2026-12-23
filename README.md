@@ -27,6 +27,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
@@ -141,6 +142,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2262-total-appeal-of-a-string) |
 ## Backtracking
 |  |
 | ------- |
@@ -158,6 +160,7 @@
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
+| [2262-total-appeal-of-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2262-total-appeal-of-a-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
