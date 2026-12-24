@@ -296,6 +296,7 @@
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
@@ -307,6 +308,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Memoization
 |  |
@@ -322,6 +324,7 @@
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0222-count-complete-tree-nodes) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0654-maximum-binary-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0654-maximum-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
@@ -356,6 +359,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Ordered Set
 |  |
