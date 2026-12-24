@@ -62,6 +62,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0164-maximum-gap](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0414-third-maximum-number) |
@@ -119,6 +120,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0164-maximum-gap) |
+| [0217-contains-duplicate](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0414-third-maximum-number) |
@@ -156,6 +158,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0389-find-the-difference) |
