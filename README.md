@@ -183,6 +183,7 @@
 | [0189-rotate-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0412-fizz-buzz) |
@@ -395,4 +396,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
