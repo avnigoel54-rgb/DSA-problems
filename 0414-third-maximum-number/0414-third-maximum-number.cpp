@@ -1,14 +1,21 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        long long mx=LLONG_MIN,smx=LLONG_MIN,tmx=LLONG_MIN;
+        long long mx = LLONG_MIN, s_mx = LLONG_MIN, t_mx = LLONG_MIN;
         for(int i:nums){
-            if(i==mx or i==smx or i==tmx) continue;
-            if(i>mx){tmx=smx; smx=mx; mx=i;}
-            else if(i>smx){tmx=smx; smx=i;}
-            else if(i>tmx)tmx=i;
+            if(i == mx or i == s_mx or i == t_mx) continue;
+            if(i>mx){
+                t_mx = s_mx;
+                s_mx = mx;
+                mx = i;
+            }
+            else if(i>s_mx){
+                t_mx =s_mx;
+                s_mx = i;
+            }
+            else if(i>t_mx) t_mx = i;
         }
-        if(tmx!=LLONG_MIN)return tmx;
+        if(t_mx != LLONG_MIN) return t_mx;
         return mx;
     }
 };
