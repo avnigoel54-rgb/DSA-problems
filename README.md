@@ -61,6 +61,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0164-maximum-gap](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0164-maximum-gap) |
+| [0189-rotate-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0414-third-maximum-number) |
@@ -174,6 +175,7 @@
 | [0007-reverse-integer](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0029-divide-two-integers) |
+| [0189-rotate-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0367-valid-perfect-square) |
@@ -246,6 +248,7 @@
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0143-reorder-list) |
+| [0189-rotate-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0287-find-the-duplicate-number) |
 | [0611-valid-triangle-number](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0611-valid-triangle-number) |
