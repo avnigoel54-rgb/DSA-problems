@@ -191,6 +191,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0477-total-hamming-distance) |
 | [0504-base-7](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0504-base-7) |
+| [0672-bulb-switcher-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0672-bulb-switcher-ii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -208,6 +209,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0477-total-hamming-distance](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Greedy
 |  |
@@ -235,6 +237,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
@@ -361,6 +364,7 @@
 | [0098-validate-binary-search-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0100-same-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Ordered Set
 |  |
