@@ -98,6 +98,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -138,6 +140,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -174,6 +177,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/avnigoel54-rgb/DSA-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
